@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("/static/images/background-1.gif");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  padding: 20px;
+}
+
+.custom-container {
+  background: rgba(255, 255, 255, 0.207); /* slight transparency to background */
+  border: 1px solid rgba(0, 0, 0, 0.1);  /* translucent border */
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 800px;
+  width: 100%;
+  margin: 40px auto;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); /* subtle glow */
+}
+
+
+
+h1, h3, h4 {
+  text-align: center;
+  color: #333;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+input[type="file"], select, button {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.result {
+  background: #e0ffe0;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+.img-preview {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #000;
+  border-radius: 10px;
+}
